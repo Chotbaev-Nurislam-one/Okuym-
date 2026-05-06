@@ -1,0 +1,3365 @@
+[
+  {
+    "id": 1,
+    "userId": "1775577578102",
+    "scenarioId": 1,
+    "status": "completed",
+    "currentDay": 31,
+    "budget": 85000,
+    "initialBudget": 100000,
+    "satisfaction": 0,
+    "quality": 85,
+    "completedTasks": [],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ РИСК: Изменение требований. Все задачи задержаны на 3 дня",
+        "type": "risk"
+      },
+      {
+        "day": 3,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 4,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "⚠️ РИСК: Перегорание разработчика. Качество снижено на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 5,
+        "message": "⚠️ РИСК: Низкая мотивация команды. Удовлетворенность снижена на 10%",
+        "type": "risk"
+      },
+      {
+        "day": 6,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 6,
+        "message": "⚠️ РИСК: Задержка сервера. Все задачи задержаны на 2 дня",
+        "type": "risk"
+      },
+      {
+        "day": 7,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 8,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 9,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 10,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 11,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 12,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 13,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 14,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 15,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 16,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 17,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 18,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 18,
+        "message": "⚠️ РИСК: Бюджетные риски. Бюджет уменьшен на 15 000 сом",
+        "type": "risk"
+      },
+      {
+        "day": 19,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 20,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 21,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 22,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 23,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 24,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 25,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 26,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 27,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 28,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 29,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 30,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 31,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 31,
+        "message": "📅 Проект завершен с превышением срока. Срок: 30 дней, фактически: 31 день",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 3,
+        "name": "Изменение требований",
+        "probability": 40,
+        "type": "time",
+        "severity": 3,
+        "description": "Заказчик может запросить новые функции",
+        "dayOccurred": 2,
+        "effect": "Все задачи задержаны на 3 дня"
+      },
+      {
+        "id": 2,
+        "name": "Перегорание разработчика",
+        "probability": 25,
+        "type": "quality",
+        "severity": 15,
+        "description": "Высокая нагрузка может снизить качество кода",
+        "dayOccurred": 5,
+        "effect": "Качество снижено на 15%"
+      },
+      {
+        "id": 5,
+        "name": "Низкая мотивация команды",
+        "probability": 35,
+        "type": "satisfaction",
+        "severity": 10,
+        "description": "Снижение удовлетворенности может повлиять на скорость",
+        "dayOccurred": 5,
+        "effect": "Удовлетворенность снижена на 10%"
+      },
+      {
+        "id": 1,
+        "name": "Задержка сервера",
+        "probability": 30,
+        "type": "time",
+        "severity": 2,
+        "description": "Проблемы с хостингом могут задержать разработку",
+        "dayOccurred": 6,
+        "effect": "Все задачи задержаны на 2 дня"
+      },
+      {
+        "id": 4,
+        "name": "Бюджетные риски",
+        "probability": 20,
+        "type": "budget",
+        "severity": 15,
+        "description": "Непредвиденные расходы могут превысить бюджет",
+        "dayOccurred": 18,
+        "effect": "Бюджет уменьшен на 15 000 сом"
+      }
+    ],
+    "startedAt": "2026-04-28T09:23:01.643Z",
+    "lastUpdatedAt": "2026-04-28T09:24:22.518Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T09:24:22.517Z",
+    "finalMetrics": {
+      "totalDelay": 0,
+      "budgetUsed": 15000,
+      "budgetVariance": -85,
+      "timeVariance": 3.3333333333333335,
+      "finalSatisfaction": 0,
+      "finalQuality": 85,
+      "completedTasksCount": 0,
+      "totalTasksCount": 10
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 10 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 85.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "😟",
+          "title": "Низкая удовлетворенность стейкхолдеров",
+          "description": "Удовлетворенность упала до 0%. Клиент недоволен результатом.",
+          "detailed": "\n        **Факторы, влияющие на удовлетворенность:**\n        • Задержки сроков\n        • Превышение бюджета\n        • Низкое качество выполнения\n        • Плохая коммуникация\n        \n        **Как повысить удовлетворенность:**\n        1. Держите клиента в курсе прогресса через регулярные отчеты\n        2. Сдавайте промежуточные результаты для обратной связи\n        3. Быстро реагируйте на замечания\n        4. Управляйте ожиданиями — не обещайте невозможного\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 5 из 5 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Изменение требований (день 2)\n• Перегорание разработчика (день 5)\n• Низкая мотивация команды (день 5)\n• Задержка сервера (день 6)\n• Бюджетные риски (день 18)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 2,
+    "userId": "1775577578102",
+    "scenarioId": 1,
+    "status": "in_progress",
+    "currentDay": 1,
+    "budget": 100000,
+    "initialBudget": 100000,
+    "satisfaction": 100,
+    "quality": 100,
+    "completedTasks": [],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [],
+    "startedAt": "2026-04-28T09:35:27.164Z",
+    "lastUpdatedAt": "2026-04-28T09:35:27.164Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0
+    }
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "scenarioId": 1,
+    "status": "in_progress",
+    "currentDay": 1,
+    "budget": 100000,
+    "initialBudget": 100000,
+    "satisfaction": 100,
+    "quality": 100,
+    "completedTasks": [],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "pending",
+        "progress": 0,
+        "assignedTo": null,
+        "actualStartDay": null,
+        "actualEndDay": null,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [],
+    "startedAt": "2026-04-28T09:51:44.659Z",
+    "lastUpdatedAt": "2026-04-28T09:51:44.659Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0
+    }
+  },
+  {
+    "id": 4,
+    "userId": 1,
+    "scenarioId": 1,
+    "status": "completed",
+    "currentDay": 15,
+    "budget": 85000,
+    "initialBudget": 100000,
+    "satisfaction": 100,
+    "quality": 70,
+    "completedTasks": [
+      10,
+      1,
+      9,
+      2,
+      6,
+      7,
+      8,
+      9,
+      7,
+      3,
+      5,
+      6,
+      4
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 1,
+        "actualEndDay": 5,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 1,
+        "actualEndDay": 7,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 4,
+        "actualStartDay": 1,
+        "actualEndDay": 11,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 10,
+        "actualEndDay": 15,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 1,
+        "actualEndDay": 11,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 12,
+        "actualEndDay": 13,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 8,
+        "actualEndDay": 9,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 5,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 7,
+        "actualEndDay": 8,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 1,
+        "actualEndDay": 3,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ РИСК: Низкая мотивация команды. Удовлетворенность снижена на 10%",
+        "type": "risk"
+      },
+      {
+        "day": 2,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 3,
+        "message": "✅ Задача \"Запуск и мониторинг\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 3,
+        "message": "⚠️ РИСК: Перегорание разработчика. Качество снижено на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 3,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 4,
+        "message": "⚠️ РИСК: Задержка сервера. Все задачи задержаны на 2 дня",
+        "type": "risk"
+      },
+      {
+        "day": 4,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Финальное тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 5,
+        "message": "⚠️ РИСК: Изменение требований. Все задачи задержаны на 3 дня",
+        "type": "risk"
+      },
+      {
+        "day": 7,
+        "message": "✅ Задача \"Дизайн макетов\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 7,
+        "message": "⚠️ РИСК: Бюджетные риски. Бюджет уменьшен на 15 000 сом",
+        "type": "risk"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Наполнение контентом\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"SEO оптимизация\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Финальное тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Наполнение контентом\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 11,
+        "message": "✅ Задача \"Верстка страниц\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 11,
+        "message": "✅ Задача \"Интеграция БД\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 13,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 15,
+        "message": "✅ Задача \"Разработка модулей\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 15,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 15 дней",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 5,
+        "name": "Низкая мотивация команды",
+        "probability": 35,
+        "type": "satisfaction",
+        "severity": 10,
+        "description": "Снижение удовлетворенности может повлиять на скорость",
+        "dayOccurred": 2,
+        "effect": "Удовлетворенность снижена на 10%"
+      },
+      {
+        "id": 2,
+        "name": "Перегорание разработчика",
+        "probability": 25,
+        "type": "quality",
+        "severity": 15,
+        "description": "Высокая нагрузка может снизить качество кода",
+        "dayOccurred": 3,
+        "effect": "Качество снижено на 15%"
+      },
+      {
+        "id": 1,
+        "name": "Задержка сервера",
+        "probability": 30,
+        "type": "time",
+        "severity": 2,
+        "description": "Проблемы с хостингом могут задержать разработку",
+        "dayOccurred": 4,
+        "effect": "Все задачи задержаны на 2 дня"
+      },
+      {
+        "id": 3,
+        "name": "Изменение требований",
+        "probability": 40,
+        "type": "time",
+        "severity": 3,
+        "description": "Заказчик может запросить новые функции",
+        "dayOccurred": 5,
+        "effect": "Все задачи задержаны на 3 дня"
+      },
+      {
+        "id": 4,
+        "name": "Бюджетные риски",
+        "probability": 20,
+        "type": "budget",
+        "severity": 15,
+        "description": "Непредвиденные расходы могут превысить бюджет",
+        "dayOccurred": 7,
+        "effect": "Бюджет уменьшен на 15 000 сом"
+      }
+    ],
+    "startedAt": "2026-04-28T10:41:29.122Z",
+    "lastUpdatedAt": "2026-04-28T10:44:01.829Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T10:44:01.826Z",
+    "finalMetrics": {
+      "totalDelay": 39,
+      "budgetUsed": 15000,
+      "budgetVariance": -85,
+      "timeVariance": -50,
+      "finalSatisfaction": 100,
+      "finalQuality": 70,
+      "completedTasksCount": 13,
+      "totalTasksCount": 10
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 10 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 85.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🚀",
+          "title": "Досрочное завершение!",
+          "description": "Вы завершили проект на 50.0% быстрее срока. Превосходный тайм-менеджмент!",
+          "detailed": "\n        **Что способствовало успеху:**\n        • Четкое планирование и распределение задач\n        • Быстрая реакция на изменения\n        • Эффективная коммуникация с командой\n        \n        **Как закрепить успех:** \n        Попробуйте более сложный кейс, где сроки будут жестче, а задач больше. Ваш текущий уровень позволяет переходить на следующий этап.\n      "
+        },
+        {
+          "type": "success",
+          "icon": "⭐",
+          "title": "Высокая удовлетворенность!",
+          "description": "Удовлетворенность составила 100%. Клиент в восторге от вашей работы!",
+          "detailed": "\n        **Поздравляем! Вы показали отличный результат.**\n        \n        **Что вы делали правильно:**\n        • Укладывались в сроки и бюджет\n        • Качественно выполняли задачи\n        • Вероятно, хорошо коммуницировали с командой и стейкхолдерами\n        \n        **Следующий уровень:** Попробуйте управлять проектом с более агрессивными сроками или меньшим бюджетом — это проверит ваши навыки на прочность.\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 5 из 5 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Низкая мотивация команды (день 2)\n• Перегорание разработчика (день 3)\n• Задержка сервера (день 4)\n• Изменение требований (день 5)\n• Бюджетные риски (день 7)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 5,
+    "userId": 1,
+    "scenarioId": 2,
+    "status": "completed",
+    "currentDay": 23,
+    "budget": 180000,
+    "initialBudget": 180000,
+    "satisfaction": 100,
+    "quality": 65,
+    "completedTasks": [
+      1,
+      2,
+      4,
+      3,
+      5,
+      7,
+      6
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Исследование рынка",
+        "startDay": 1,
+        "endDay": 5,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 1,
+        "actualEndDay": 5,
+        "plannedStartDay": 1,
+        "plannedEndDay": 5,
+        "delay": 4,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "UX/UI дизайн",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 12,
+        "dependencies": [
+          1
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 4,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Backend разработка",
+        "startDay": 10,
+        "endDay": 30,
+        "dailyProgress": 6,
+        "dependencies": [
+          1
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 1,
+        "actualEndDay": 12,
+        "plannedStartDay": 10,
+        "plannedEndDay": 30,
+        "delay": 4,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Frontend разработка",
+        "startDay": 12,
+        "endDay": 35,
+        "dailyProgress": 7,
+        "dependencies": [
+          2,
+          3
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 1,
+        "actualEndDay": 11,
+        "plannedStartDay": 12,
+        "plannedEndDay": 35,
+        "delay": 4,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция API",
+        "startDay": 20,
+        "endDay": 32,
+        "dailyProgress": 8,
+        "dependencies": [
+          3
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 13,
+        "plannedStartDay": 20,
+        "plannedEndDay": 32,
+        "delay": 4,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 30,
+        "endDay": 40,
+        "dailyProgress": 10,
+        "dependencies": [
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 15,
+        "actualEndDay": 23,
+        "plannedStartDay": 30,
+        "plannedEndDay": 40,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Публикация",
+        "startDay": 41,
+        "endDay": 45,
+        "dailyProgress": 25,
+        "dependencies": [
+          6
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 16,
+        "actualEndDay": 19,
+        "plannedStartDay": 41,
+        "plannedEndDay": 45,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Разработка мобильного приложения\" запущен. Бюджет: 180 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 2,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 3,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 4,
+        "message": "⚠️ РИСК: Сложности интеграции. Все задачи задержаны на 4 дня",
+        "type": "risk"
+      },
+      {
+        "day": 4,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Исследование рынка\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"UX/UI дизайн\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 11,
+        "message": "✅ Задача \"Frontend разработка\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 11,
+        "message": "⚠️ РИСК: Баги на проде. Качество снижено на 20%",
+        "type": "risk"
+      },
+      {
+        "day": 12,
+        "message": "✅ Задача \"Backend разработка\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 13,
+        "message": "✅ Задача \"Интеграция API\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 14,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 15,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 19,
+        "message": "✅ Задача \"Публикация\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 23,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 23,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 23 дня",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 1,
+        "name": "Сложности интеграции",
+        "probability": 35,
+        "type": "time",
+        "severity": 4,
+        "description": "Проблемы с внешними API",
+        "dayOccurred": 4,
+        "effect": "Все задачи задержаны на 4 дня"
+      },
+      {
+        "id": 2,
+        "name": "Баги на проде",
+        "probability": 25,
+        "type": "quality",
+        "severity": 20,
+        "description": "Ошибки после релиза",
+        "dayOccurred": 11,
+        "effect": "Качество снижено на 20%"
+      }
+    ],
+    "startedAt": "2026-04-28T11:00:33.891Z",
+    "lastUpdatedAt": "2026-04-28T11:01:54.011Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T11:01:54.009Z",
+    "finalMetrics": {
+      "totalDelay": 20,
+      "budgetUsed": 0,
+      "budgetVariance": -100,
+      "timeVariance": -48.888888888888886,
+      "finalSatisfaction": 100,
+      "finalQuality": 65,
+      "completedTasksCount": 7,
+      "totalTasksCount": 7
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 7 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 100.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🚀",
+          "title": "Досрочное завершение!",
+          "description": "Вы завершили проект на 48.9% быстрее срока. Превосходный тайм-менеджмент!",
+          "detailed": "\n        **Что способствовало успеху:**\n        • Четкое планирование и распределение задач\n        • Быстрая реакция на изменения\n        • Эффективная коммуникация с командой\n        \n        **Как закрепить успех:** \n        Попробуйте более сложный кейс, где сроки будут жестче, а задач больше. Ваш текущий уровень позволяет переходить на следующий этап.\n      "
+        },
+        {
+          "type": "success",
+          "icon": "⭐",
+          "title": "Высокая удовлетворенность!",
+          "description": "Удовлетворенность составила 100%. Клиент в восторге от вашей работы!",
+          "detailed": "\n        **Поздравляем! Вы показали отличный результат.**\n        \n        **Что вы делали правильно:**\n        • Укладывались в сроки и бюджет\n        • Качественно выполняли задачи\n        • Вероятно, хорошо коммуницировали с командой и стейкхолдерами\n        \n        **Следующий уровень:** Попробуйте управлять проектом с более агрессивными сроками или меньшим бюджетом — это проверит ваши навыки на прочность.\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 2 из 2 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Сложности интеграции (день 4)\n• Баги на проде (день 11)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 6,
+    "userId": 1,
+    "scenarioId": 3,
+    "status": "completed",
+    "currentDay": 23,
+    "budget": 90000,
+    "initialBudget": 90000,
+    "satisfaction": 27,
+    "quality": 75,
+    "completedTasks": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      6,
+      4
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Выбор CRM",
+        "startDay": 1,
+        "endDay": 4,
+        "dailyProgress": 25,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 8,
+        "actualEndDay": 9,
+        "plannedStartDay": 1,
+        "plannedEndDay": 4,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Настройка системы",
+        "startDay": 5,
+        "endDay": 12,
+        "dailyProgress": 12,
+        "dependencies": [
+          1
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 3,
+        "actualEndDay": 9,
+        "plannedStartDay": 5,
+        "plannedEndDay": 12,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Импорт данных",
+        "startDay": 10,
+        "endDay": 15,
+        "dailyProgress": 15,
+        "dependencies": [
+          2
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 3,
+        "actualEndDay": 9,
+        "plannedStartDay": 10,
+        "plannedEndDay": 15,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Обучение персонала",
+        "startDay": 13,
+        "endDay": 20,
+        "dailyProgress": 14,
+        "dependencies": [
+          2
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 16,
+        "actualEndDay": 23,
+        "plannedStartDay": 13,
+        "plannedEndDay": 20,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 23,
+        "dailyProgress": 18,
+        "dependencies": [
+          3,
+          4
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 10,
+        "actualEndDay": 15,
+        "plannedStartDay": 18,
+        "plannedEndDay": 23,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Запуск",
+        "startDay": 24,
+        "endDay": 25,
+        "dailyProgress": 50,
+        "dependencies": [
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 20,
+        "actualEndDay": 22,
+        "plannedStartDay": 24,
+        "plannedEndDay": 25,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Внедрение CRM системы\" запущен. Бюджет: 90 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ РИСК: Потеря данных. Качество снижено на 25%",
+        "type": "risk"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Выбор CRM\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 6,
+        "message": "⚠️ РИСК: Сопротивление сотрудников. Удовлетворенность снижена на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Выбор CRM\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Настройка системы\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Импорт данных\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 10,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 15,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 16,
+        "message": "⚠️ Внимание: Нет активных задач! Назначьте задачи членам команды.",
+        "type": "warning"
+      },
+      {
+        "day": 22,
+        "message": "✅ Задача \"Запуск\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 23,
+        "message": "✅ Задача \"Обучение персонала\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 23,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 23 дня",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 2,
+        "name": "Потеря данных",
+        "probability": 20,
+        "type": "quality",
+        "severity": 25,
+        "description": "Ошибки при миграции данных",
+        "dayOccurred": 2,
+        "effect": "Качество снижено на 25%"
+      },
+      {
+        "id": 1,
+        "name": "Сопротивление сотрудников",
+        "probability": 40,
+        "type": "satisfaction",
+        "severity": 15,
+        "description": "Сотрудники не хотят менять процессы",
+        "dayOccurred": 6,
+        "effect": "Удовлетворенность снижена на 15%"
+      }
+    ],
+    "startedAt": "2026-04-28T11:11:22.677Z",
+    "lastUpdatedAt": "2026-04-28T11:12:47.384Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T11:12:47.382Z",
+    "finalMetrics": {
+      "totalDelay": 0,
+      "budgetUsed": 0,
+      "budgetVariance": -100,
+      "timeVariance": -8,
+      "finalSatisfaction": 27,
+      "finalQuality": 75,
+      "completedTasksCount": 7,
+      "totalTasksCount": 6
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 6 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 100.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "😟",
+          "title": "Низкая удовлетворенность стейкхолдеров",
+          "description": "Удовлетворенность упала до 27%. Клиент недоволен результатом.",
+          "detailed": "\n        **Факторы, влияющие на удовлетворенность:**\n        • Задержки сроков\n        • Превышение бюджета\n        • Низкое качество выполнения\n        • Плохая коммуникация\n        \n        **Как повысить удовлетворенность:**\n        1. Держите клиента в курсе прогресса через регулярные отчеты\n        2. Сдавайте промежуточные результаты для обратной связи\n        3. Быстро реагируйте на замечания\n        4. Управляйте ожиданиями — не обещайте невозможного\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 2 из 2 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Потеря данных (день 2)\n• Сопротивление сотрудников (день 6)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 7,
+    "userId": 1,
+    "scenarioId": 1,
+    "status": "completed",
+    "currentDay": 14,
+    "budget": 100000,
+    "initialBudget": 100000,
+    "satisfaction": 94,
+    "quality": 70,
+    "completedTasks": [
+      1,
+      2,
+      10,
+      3,
+      9,
+      5,
+      6,
+      8,
+      4,
+      7
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 6,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 5,
+        "actualEndDay": 8,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 5,
+        "actualEndDay": 10,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 5,
+        "actualEndDay": 14,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 4,
+        "actualStartDay": 5,
+        "actualEndDay": 12,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 6,
+        "actualEndDay": 13,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 4,
+        "actualStartDay": 6,
+        "actualEndDay": 14,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 6,
+        "actualEndDay": 13,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 6,
+        "actualEndDay": 10,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 0,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 6,
+        "actualEndDay": 8,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 5,
+        "message": "⚠️ РИСК: Задержка сервера. Все задачи задержаны на 2 дня",
+        "type": "risk"
+      },
+      {
+        "day": 6,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 6,
+        "message": "⚠️ РИСК: Перегорание разработчика. Качество снижено на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 7,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Дизайн макетов\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Запуск и мониторинг\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 9,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 10,
+        "message": "✅ Задача \"Верстка страниц\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 10,
+        "message": "✅ Задача \"Финальное тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 12,
+        "message": "✅ Задача \"Интеграция БД\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 13,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 13,
+        "message": "✅ Задача \"SEO оптимизация\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 14,
+        "message": "✅ Задача \"Разработка модулей\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 14,
+        "message": "✅ Задача \"Наполнение контентом\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 14,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 14 дней",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 1,
+        "name": "Задержка сервера",
+        "probability": 30,
+        "type": "time",
+        "severity": 2,
+        "description": "Проблемы с хостингом могут задержать разработку",
+        "dayOccurred": 5,
+        "effect": "Все задачи задержаны на 2 дня"
+      },
+      {
+        "id": 2,
+        "name": "Перегорание разработчика",
+        "probability": 25,
+        "type": "quality",
+        "severity": 15,
+        "description": "Высокая нагрузка может снизить качество кода",
+        "dayOccurred": 6,
+        "effect": "Качество снижено на 15%"
+      }
+    ],
+    "startedAt": "2026-04-28T16:46:53.199Z",
+    "lastUpdatedAt": "2026-04-28T16:53:36.529Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T16:53:36.527Z",
+    "finalMetrics": {
+      "totalDelay": 10,
+      "budgetUsed": 0,
+      "budgetVariance": -100,
+      "timeVariance": -53.333333333333336,
+      "finalSatisfaction": 94,
+      "finalQuality": 70,
+      "completedTasksCount": 10,
+      "totalTasksCount": 10
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 10 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 100.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🚀",
+          "title": "Досрочное завершение!",
+          "description": "Вы завершили проект на 53.3% быстрее срока. Превосходный тайм-менеджмент!",
+          "detailed": "\n        **Что способствовало успеху:**\n        • Четкое планирование и распределение задач\n        • Быстрая реакция на изменения\n        • Эффективная коммуникация с командой\n        \n        **Как закрепить успех:** \n        Попробуйте более сложный кейс, где сроки будут жестче, а задач больше. Ваш текущий уровень позволяет переходить на следующий этап.\n      "
+        },
+        {
+          "type": "success",
+          "icon": "⭐",
+          "title": "Высокая удовлетворенность!",
+          "description": "Удовлетворенность составила 94%. Клиент в восторге от вашей работы!",
+          "detailed": "\n        **Поздравляем! Вы показали отличный результат.**\n        \n        **Что вы делали правильно:**\n        • Укладывались в сроки и бюджет\n        • Качественно выполняли задачи\n        • Вероятно, хорошо коммуницировали с командой и стейкхолдерами\n        \n        **Следующий уровень:** Попробуйте управлять проектом с более агрессивными сроками или меньшим бюджетом — это проверит ваши навыки на прочность.\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 2 из 2 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Задержка сервера (день 5)\n• Перегорание разработчика (день 6)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 8,
+    "userId": 1,
+    "scenarioId": 1,
+    "status": "completed",
+    "currentDay": 17,
+    "budget": 100000,
+    "initialBudget": 100000,
+    "satisfaction": 100,
+    "quality": 65,
+    "completedTasks": [
+      10,
+      1,
+      9,
+      6,
+      2,
+      7,
+      8,
+      3,
+      5,
+      1,
+      4
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 15,
+        "actualEndDay": 16,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 1,
+        "actualEndDay": 9,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 15,
+        "actualEndDay": 17,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 1,
+        "actualEndDay": 11,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 1,
+        "actualEndDay": 7,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 1,
+        "actualEndDay": 6,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 2,
+        "actualEndDay": 4,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 0,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ РИСК: Задержка сервера. Все задачи задержаны на 2 дня",
+        "type": "risk"
+      },
+      {
+        "day": 2,
+        "message": "⚠️ РИСК: Перегорание разработчика. Качество снижено на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 2,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 3,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 4,
+        "message": "✅ Задача \"Запуск и мониторинг\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 4,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 5,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 6,
+        "message": "✅ Задача \"Финальное тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 7,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Дизайн макетов\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Наполнение контентом\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"SEO оптимизация\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Верстка страниц\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 11,
+        "message": "✅ Задача \"Интеграция БД\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 16,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 17,
+        "message": "✅ Задача \"Разработка модулей\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 17,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 17 дней",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 1,
+        "name": "Задержка сервера",
+        "probability": 30,
+        "type": "time",
+        "severity": 2,
+        "description": "Проблемы с хостингом могут задержать разработку",
+        "dayOccurred": 2,
+        "effect": "Все задачи задержаны на 2 дня"
+      },
+      {
+        "id": 2,
+        "name": "Перегорание разработчика",
+        "probability": 25,
+        "type": "quality",
+        "severity": 15,
+        "description": "Высокая нагрузка может снизить качество кода",
+        "dayOccurred": 2,
+        "effect": "Качество снижено на 15%"
+      }
+    ],
+    "startedAt": "2026-04-28T16:54:26.684Z",
+    "lastUpdatedAt": "2026-04-28T16:55:38.413Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-28T16:55:38.411Z",
+    "finalMetrics": {
+      "totalDelay": 18,
+      "budgetUsed": 0,
+      "budgetVariance": -100,
+      "timeVariance": -43.333333333333336,
+      "finalSatisfaction": 100,
+      "finalQuality": 65,
+      "completedTasksCount": 11,
+      "totalTasksCount": 10
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 10 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 100.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🚀",
+          "title": "Досрочное завершение!",
+          "description": "Вы завершили проект на 43.3% быстрее срока. Превосходный тайм-менеджмент!",
+          "detailed": "\n        **Что способствовало успеху:**\n        • Четкое планирование и распределение задач\n        • Быстрая реакция на изменения\n        • Эффективная коммуникация с командой\n        \n        **Как закрепить успех:** \n        Попробуйте более сложный кейс, где сроки будут жестче, а задач больше. Ваш текущий уровень позволяет переходить на следующий этап.\n      "
+        },
+        {
+          "type": "success",
+          "icon": "⭐",
+          "title": "Высокая удовлетворенность!",
+          "description": "Удовлетворенность составила 100%. Клиент в восторге от вашей работы!",
+          "detailed": "\n        **Поздравляем! Вы показали отличный результат.**\n        \n        **Что вы делали правильно:**\n        • Укладывались в сроки и бюджет\n        • Качественно выполняли задачи\n        • Вероятно, хорошо коммуницировали с командой и стейкхолдерами\n        \n        **Следующий уровень:** Попробуйте управлять проектом с более агрессивными сроками или меньшим бюджетом — это проверит ваши навыки на прочность.\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 2 из 2 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Задержка сервера (день 2)\n• Перегорание разработчика (день 2)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  },
+  {
+    "id": 9,
+    "userId": 1,
+    "scenarioId": 1,
+    "status": "completed",
+    "currentDay": 16,
+    "budget": 100000,
+    "initialBudget": 100000,
+    "satisfaction": 100,
+    "quality": 65,
+    "completedTasks": [
+      10,
+      1,
+      9,
+      2,
+      7,
+      6,
+      8,
+      3,
+      1,
+      1,
+      5,
+      4
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Анализ требований",
+        "startDay": 1,
+        "endDay": 3,
+        "dailyProgress": 20,
+        "dependencies": [],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 12,
+        "actualEndDay": 13,
+        "plannedStartDay": 1,
+        "plannedEndDay": 3,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 2,
+        "title": "Дизайн макетов",
+        "startDay": 2,
+        "endDay": 7,
+        "dailyProgress": 15,
+        "dependencies": [
+          1
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 3,
+        "actualStartDay": 1,
+        "actualEndDay": 8,
+        "plannedStartDay": 2,
+        "plannedEndDay": 7,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 3,
+        "title": "Верстка страниц",
+        "startDay": 4,
+        "endDay": 12,
+        "dailyProgress": 10,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 1,
+        "actualEndDay": 10,
+        "plannedStartDay": 4,
+        "plannedEndDay": 12,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 4,
+        "title": "Разработка модулей",
+        "startDay": 5,
+        "endDay": 20,
+        "dailyProgress": 6,
+        "dependencies": [
+          2
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 2,
+        "actualEndDay": 16,
+        "plannedStartDay": 5,
+        "plannedEndDay": 20,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 5,
+        "title": "Интеграция БД",
+        "startDay": 10,
+        "endDay": 18,
+        "dailyProgress": 10,
+        "dependencies": [
+          4
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 4,
+        "actualStartDay": 2,
+        "actualEndDay": 14,
+        "plannedStartDay": 10,
+        "plannedEndDay": 18,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 6,
+        "title": "Тестирование",
+        "startDay": 18,
+        "endDay": 25,
+        "dailyProgress": 12,
+        "dependencies": [
+          3,
+          4,
+          5
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 2,
+        "actualEndDay": 9,
+        "plannedStartDay": 18,
+        "plannedEndDay": 25,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 7,
+        "title": "Наполнение контентом",
+        "startDay": 20,
+        "endDay": 26,
+        "dailyProgress": 15,
+        "dependencies": [
+          3
+        ],
+        "priority": "low",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 1,
+        "actualStartDay": 2,
+        "actualEndDay": 8,
+        "plannedStartDay": 20,
+        "plannedEndDay": 26,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 8,
+        "title": "SEO оптимизация",
+        "startDay": 22,
+        "endDay": 27,
+        "dailyProgress": 15,
+        "dependencies": [
+          6
+        ],
+        "priority": "medium",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 2,
+        "actualEndDay": 9,
+        "plannedStartDay": 22,
+        "plannedEndDay": 27,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 9,
+        "title": "Финальное тестирование",
+        "startDay": 26,
+        "endDay": 29,
+        "dailyProgress": 20,
+        "dependencies": [
+          6,
+          7,
+          8
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 2,
+        "actualStartDay": 2,
+        "actualEndDay": 7,
+        "plannedStartDay": 26,
+        "plannedEndDay": 29,
+        "delay": 2,
+        "priorityChanges": 0
+      },
+      {
+        "id": 10,
+        "title": "Запуск и мониторинг",
+        "startDay": 29,
+        "endDay": 30,
+        "dailyProgress": 50,
+        "dependencies": [
+          9
+        ],
+        "priority": "high",
+        "status": "completed",
+        "progress": 100,
+        "assignedTo": 5,
+        "actualStartDay": 2,
+        "actualEndDay": 4,
+        "plannedStartDay": 29,
+        "plannedEndDay": 30,
+        "delay": 2,
+        "priorityChanges": 0
+      }
+    ],
+    "logs": [
+      {
+        "day": 0,
+        "message": "Проект \"Запуск корпоративного сайта\" запущен. Бюджет: 100 000 сом",
+        "type": "info"
+      },
+      {
+        "day": 3,
+        "message": "⚠️ РИСК: Задержка сервера. Все задачи задержаны на 2 дня",
+        "type": "risk"
+      },
+      {
+        "day": 3,
+        "message": "⚠️ РИСК: Перегорание разработчика. Качество снижено на 15%",
+        "type": "risk"
+      },
+      {
+        "day": 3,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 4,
+        "message": "✅ Задача \"Запуск и мониторинг\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 4,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 5,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 5,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 6,
+        "message": "🔥 Внимание: Слишком много задач с высоким приоритетом! Команда перегружена, качество падает.",
+        "type": "warning"
+      },
+      {
+        "day": 7,
+        "message": "✅ Задача \"Финальное тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Дизайн макетов\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 8,
+        "message": "✅ Задача \"Наполнение контентом\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"Тестирование\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 9,
+        "message": "✅ Задача \"SEO оптимизация\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 10,
+        "message": "✅ Задача \"Верстка страниц\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 12,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 13,
+        "message": "✅ Задача \"Анализ требований\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 14,
+        "message": "✅ Задача \"Интеграция БД\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 16,
+        "message": "✅ Задача \"Разработка модулей\" завершена!",
+        "type": "success"
+      },
+      {
+        "day": 16,
+        "message": "🎉 ПОЗДРАВЛЯЕМ! Проект успешно завершен за 16 дней",
+        "type": "completed"
+      }
+    ],
+    "activeRisks": [],
+    "occurredRisks": [
+      {
+        "id": 1,
+        "name": "Задержка сервера",
+        "probability": 30,
+        "type": "time",
+        "severity": 2,
+        "description": "Проблемы с хостингом могут задержать разработку",
+        "dayOccurred": 3,
+        "effect": "Все задачи задержаны на 2 дня"
+      },
+      {
+        "id": 2,
+        "name": "Перегорание разработчика",
+        "probability": 25,
+        "type": "quality",
+        "severity": 15,
+        "description": "Высокая нагрузка может снизить качество кода",
+        "dayOccurred": 3,
+        "effect": "Качество снижено на 15%"
+      }
+    ],
+    "startedAt": "2026-04-29T12:31:51.912Z",
+    "lastUpdatedAt": "2026-04-29T12:33:51.724Z",
+    "userActions": {
+      "tasksAssigned": 0,
+      "priorityChanges": 0,
+      "daysSkipped": 0,
+      "risksMitigated": 0,
+      "lastActionDay": null
+    },
+    "completedAt": "2026-04-29T12:33:51.722Z",
+    "finalMetrics": {
+      "totalDelay": 20,
+      "budgetUsed": 0,
+      "budgetVariance": -100,
+      "timeVariance": -46.666666666666664,
+      "finalSatisfaction": 100,
+      "finalQuality": 65,
+      "completedTasksCount": 12,
+      "totalTasksCount": 10
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "type": "critical",
+          "icon": "⚠️",
+          "title": "Критическая ошибка: пассивное управление",
+          "description": "Вы практически не управляли проектом! Вы просто нажимали \"Следующий день\" без назначения задач и управления приоритетами.",
+          "detailed": "\n        **Что пошло не так:**\n        • Вы не назначили ни одного исполнителя на задачи (0 из 10 задач)\n        • Вы не меняли приоритеты задач, хотя в реальном проекте приоритеты меняются ежедневно\n        • Команда не получала указаний, что привело к хаосу и срыву сроков\n        \n        **Как правильно управлять проектом:**\n        1. **Назначайте задачи сразу** — как только проект запущен, распределите задачи между членами команды\n        2. **Ежедневно проверяйте прогресс** — каждый день смотрите, какие задачи требуют внимания\n        3. **Меняйте приоритеты** — если задача становится критической, повысьте её приоритет\n        4. **Реагируйте на риски** — когда наступает риск, принимайте меры для минимизации ущерба\n        \n        **Практический совет:** В следующий раз попробуйте провести 5 минут в начале каждого \"дня\" симуляции, чтобы проверить статус всех задач и при необходимости переназначить ресурсы.\n      "
+        },
+        {
+          "type": "critical",
+          "icon": "👥",
+          "title": "Задачи остались без исполнителей",
+          "description": "Вы не назначили ни одной задачи членам команды. Без назначенных исполнителей работа не двигается.",
+          "detailed": "\n        **Последствия:**\n        • Команда простаивала, потому что не знала, что делать\n        • Прогресс задач оставался на нуле\n        • Бюджет тратился впустую на ожидание указаний\n        \n        **Как исправить:**\n        • При старте проекта сразу откройте панель задач\n        • Для каждой задачи нажмите \"Назначить\" и выберите подходящего специалиста\n        • Учитывайте эффективность сотрудников — разработчика не стоит ставить на дизайн\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "🎯",
+          "title": "Приоритеты задач не менялись",
+          "description": "Приоритеты задач оставались неизменными на протяжении всего проекта, хотя в реальности они должны пересматриваться.",
+          "detailed": "\n        **Почему это важно:**\n        • Критические задачи могут терять актуальность\n        • Новые задачи могут появляться с высоким приоритетом\n        • Зависимости между задачами требуют пересмотра расписания\n        \n        **Рекомендация:** Каждые 3-5 дней пересматривайте список задач и повышайте приоритет тем, у которых:\n        • Приближается дедлайн, а прогресс низкий\n        • От них зависят другие задачи\n        • Клиент запросил срочные изменения\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🎉",
+          "title": "Отличная экономия бюджета!",
+          "description": "Вы сэкономили 100.0% бюджета. Это отличный результат!",
+          "detailed": "\n        **Что вы сделали правильно:**\n        • Эффективно распределили ресурсы\n        • Минимизировали влияние рисков на бюджет\n        • Возможно, завершили задачи быстрее ожидаемого\n        \n        **Совет:** Сэкономленные средства можно было направить на:\n        • Повышение качества через дополнительное тестирование\n        • Премии команде для повышения мотивации\n        • Дополнительные функции, которые повысят удовлетворенность\n      "
+        },
+        {
+          "type": "success",
+          "icon": "🚀",
+          "title": "Досрочное завершение!",
+          "description": "Вы завершили проект на 46.7% быстрее срока. Превосходный проект-менеджмент!",
+          "detailed": "\n        **Что способствовало успеху:**\n        • Четкое планирование и распределение задач\n        • Быстрая реакция на изменения\n        • Эффективная коммуникация с командой\n        \n        **Как закрепить успех:** \n        Попробуйте более сложный кейс, где сроки будут жестче, а задач больше. Ваш текущий уровень позволяет переходить на следующий этап.\n      "
+        },
+        {
+          "type": "success",
+          "icon": "⭐",
+          "title": "Высокая удовлетворенность!",
+          "description": "Удовлетворенность составила 100%. Клиент в восторге от вашей работы!",
+          "detailed": "\n        **Поздравляем! Вы показали отличный результат.**\n        \n        **Что вы делали правильно:**\n        • Укладывались в сроки и бюджет\n        • Качественно выполняли задачи\n        • Вероятно, хорошо коммуницировали с командой и стейкхолдерами\n        \n        **Следующий уровень:** Попробуйте управлять проектом с более агрессивными сроками или меньшим бюджетом — это проверит ваши навыки на прочность.\n      "
+        },
+        {
+          "type": "warning",
+          "icon": "⚠️",
+          "title": "Много наступивших рисков",
+          "description": "Наступило 2 из 2 возможных рисков.",
+          "detailed": "\n        **Выявленные риски:**\n        • Задержка сервера (день 3)\n• Перегорание разработчика (день 3)\n        \n        **Как управлять рисками:**\n        1. При старте проекта изучите список возможных рисков в правой панели\n        2. Для каждого риска с вероятностью >30% продумайте план действий\n        3. Создайте резервы времени и бюджета под самые опасные риски\n        4. При наступлении риска — сразу применяйте контрмеры\n        \n        **Важно:** Невозможно предотвратить все риски, но можно минимизировать их влияние.\n      "
+        }
+      ],
+      "summary": "У вас есть критические ошибки в управлении. Обязательно изучите рекомендации выше — они помогут значительно улучшить результат в следующий раз. Начните с назначения задач и ежедневного контроля прогресса."
+    }
+  }
+]
