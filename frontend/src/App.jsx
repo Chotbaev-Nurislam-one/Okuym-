@@ -17,7 +17,7 @@ import Theory from "./pages/Theory";
 import Layout from "./components/Layout";
 
 // Настройка axios
-axios.defaults.baseURL = "http://localhost:5000/api";
+axios.defaults.baseURL = "https://okuym-lb5m.onrender.com/api";
 
 function App() {
   const [user, setUser] = useState(null);
